@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_200">#B0D4B8</color>
+    <color name="green_500">#A4C3A2</color>
+    <color name="green_700">#5D7B6F</color>
+    <color name="yellow_200">#EAD7E6</color>
+    <color name="blue_700">#D7F9FA</color>
+    <color name="black">#FF000000</color>
+    <color name="green_primary">#4CAF50</color> <!-- Xanh ngọc -->
+    <color name="green_secondary">#81C784</color> <!-- Xanh nhạt -->
+    <color name="blue_primary">#2196F3</color>      <!-- Xanh dương tươi -->
+    <color name="blue_secondary">#64B5F6</color>    <!-- Xanh dương nhạt -->
+    <color name="blue_dark">#0D47A1</color>         <!-- Xanh navy -->
+    <color name="background_light">#F5F5F5</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+</resources>

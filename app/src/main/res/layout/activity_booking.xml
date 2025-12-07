@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+android:orientation="vertical"
+android:layout_width="match_parent"
+android:layout_height="match_parent">
+
+<com.google.android.material.appbar.MaterialToolbar
+    android:id="@+id/toolbar"
+    android:layout_width="match_parent"
+    android:layout_height="?attr/actionBarSize"
+    android:background="@color/blue_primary"
+    app:titleCentered="true">
+
+    <ImageView
+        android:id="@+id/toolbarLogo"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:elevation="6dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/logo" />
+</com.google.android.material.appbar.MaterialToolbar>
+
+    <!-- nội dung -->
+    <FrameLayout
+        android:id="@+id/content_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:text="Tìm kiếm"
+            android:textAlignment="center"
+            android:textSize="25dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="10dp"
+            android:text="Tìm kiếm căn phòng phù hợp dành cho bạn"
+            android:textAlignment="center"
+            android:textSize="18dp" />
+
+        <!-- Thanh tìm kiếm -->
+        <EditText
+            android:id="@+id/edtSearchCity"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawableStart="@android:drawable/ic_menu_search"
+            android:hint="Tìm kiếm phòng theo tỉnh thành"
+            android:background="@drawable/bg_edittext"
+            android:layout_margin="20dp"/>
+
+
+        <!-- Danh sách đơn phòng -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:paddingTop="15dp"
+            android:paddingHorizontal="30dp"
+            android:id="@+id/recyclerBooking"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+
+
+
+    </LinearLayout>
+
+
+
+</FrameLayout>
+
+<!-- Thanh đáy dàn ngang -->
+<include layout="@layout/activity_bottom_nav"/>
+</LinearLayout>
+
